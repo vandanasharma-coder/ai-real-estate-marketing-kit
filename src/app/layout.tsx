@@ -18,8 +18,18 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <AppProviders>{children}</AppProviders>
-      </body>
+  <AppProviders>
+    <nav className="bg-orange-500 text-white p-4">
+      <div className="max-w-6xl mx-auto flex gap-6">
+        <a href="/">Home</a>
+        <a href="/listings/new">New Listing</a>
+        <a href="/listings">Listings</a>
+      </div>
+    </nav>
+
+    {children}
+  </AppProviders>
+</body>
     </html>
   );
 }
