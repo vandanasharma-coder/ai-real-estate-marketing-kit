@@ -9,6 +9,7 @@ export default function NewListingPage() {
   const [city, setCity] = useState("");
   const [ownerName, setOwnerName] = useState("");
   const [ownerEmail, setOwnerEmail] = useState("");
+  const [imageUrl, setImageUrl] = useState("");
 
   return (
     <div className="max-w-3xl mx-auto p-6">
@@ -33,6 +34,7 @@ export default function NewListingPage() {
               city,
               ownerName,
               ownerEmail,
+              imageUrl,
             }),
           });
 
@@ -89,6 +91,13 @@ export default function NewListingPage() {
           value={ownerEmail}
           onChange={(e) => setOwnerEmail(e.target.value)}
         />
+        <input
+  type="text"
+  placeholder="Image URL"
+  className="w-full border rounded p-3"
+  value={imageUrl}
+  onChange={(e) => setImageUrl(e.target.value)}
+/>
 
         <button
           type="submit"
